@@ -1,10 +1,10 @@
 import express from "express";
 import {
-  createTask,
-  updateTask,
-  getAllTasks,
+  postTask,
+  putTask,
+  getTasks,
   getTask,
-  deleteTask,
+  removeTask,
 } from "./controller/task.controller.js";
 import {
   createTaskRequest,
@@ -17,10 +17,10 @@ import {
 
 const router = express.Router();
 
-router.post("/", createTaskValidate(createTaskRequest), createTask);
-router.put("/:id", updateTaskValidate(updateTaskRequest), updateTask);
-router.get("/", getAllTasks);
+router.post("/", createTaskValidate(createTaskRequest), postTask);
+router.put("/:id", updateTaskValidate(updateTaskRequest), putTask);
+router.get("/", getTasks);
 router.get("/:id", getTask);
-router.delete("/:id", deleteTask);
+router.delete("/:id", removeTask);
 
 export default router;

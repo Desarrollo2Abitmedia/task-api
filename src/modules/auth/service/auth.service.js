@@ -9,7 +9,6 @@ export const registerUser = async (userData) => {
     });
     return user;
   } catch (error) {
-    console.error("Error registering user:", error);
     throw error;
   }
 };
@@ -23,7 +22,6 @@ export const loginUser = async (email, password) => {
     if (user.password !== password) throw new Error("Invalid password");
     return user;
   } catch (error) {
-    console.error("Error logging in user:", error);
     throw error;
   }
 };

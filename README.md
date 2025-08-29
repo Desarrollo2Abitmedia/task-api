@@ -4,6 +4,13 @@
 
 1. NodeJs (v22+)
 
+## Clone project
+
+```bash
+git clone https://github.com/Desarrollo2Abitmedia/task-api.git
+cd task-api
+```
+
 ## Run project
 
 ```bash
@@ -16,7 +23,17 @@ Base URL: `http://localhost:3000`
 
 ### Authentication
 
-- **Login**: `POST /login`
+```bash
+npm start
+```
+
+## Exposed APIs
+
+Base URL: `http://localhost:3000`
+
+### Authentication
+
+- **Login**: `POST /auth/login`
 
   ```json
   {
